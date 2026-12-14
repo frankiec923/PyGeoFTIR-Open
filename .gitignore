@@ -1,0 +1,25 @@
+# Keep local maps, reference data and output out of source control.
+data/
+demo/
+raw/
+examples/
+references/
+results/
+*results/
+*.zip
+*.zip.*
+*.[Ss][Pp][Aa]
+*.[Dd][Pp][Tt]
+*.csv
+*.sqlite*
+*.xlsx
+*.pdf
+*.png
+*.tif*
+*.log
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
