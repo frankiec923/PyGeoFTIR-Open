@@ -11,6 +11,12 @@ Plot and process an FTIR reflectance spectrum, compare it with mineral reference
 | Check a new instrument export | [Preview one file](#analyze-your-own-spectrum). No reference library is needed. |
 | Rank candidate minerals | [Add compatible measured references](#match-a-sample-to-mineral-references) and check the overlay and similarity scores. |
 
+## Instrument used for data collection
+
+The original PyGeoFTIR study used a **Thermo Scientific Nicolet iN10 MX Infrared Imaging Microscope** (Thermo Fisher Scientific) in reflectance mode to collect FTIR spectra and maps. The acquisition software was **OMNIC Picta**. [View the manufacturer's instrument specifications](https://documents.thermofisher.com/TFS-Assets/MSD/Specification-Sheets/nicolet-in10-mx-infrared-imaging-microscope-ps51511.pdf).
+
+The public demo uses simulated spectra. To analyze measurements from another instrument, export each reflectance spectrum as a [two-column CSV](#analyze-your-own-spectrum).
+
 ## Download and install
 
 1. On GitHub, choose **Code → Download ZIP**. Extract the ZIP before opening any files. For individual downloads, open a file on GitHub and choose **Download raw file**. Keep the notebook, [pygeoftir.py](pygeoftir.py), [generate_demo.py](generate_demo.py) and [requirements.txt](requirements.txt) in the same folder. The notebook imports both Python files.
